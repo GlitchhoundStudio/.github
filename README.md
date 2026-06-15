@@ -1,0 +1,2 @@
+# .github
+GlitchhoundStudio org profile
